@@ -1,0 +1,2 @@
+# Practica_4_Dinamica_Molecular_amb_SIESTA
+Pràctica 4: Dinàmica Molecular amb SIESTA. Xoc de molècules de N2 amb H2.
